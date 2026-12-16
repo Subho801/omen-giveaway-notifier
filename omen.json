@@ -1,5 +1,15 @@
 {
-  "updated": 1797315687,
-  "count": 0,
-  "items": []
+  "updated": 1797388403,
+  "count": 1,
+  "items": [
+    {
+      "codename": "sweepstakes-holidays2026-20261214",
+      "game": "Final Fantasy Resonance, Control Resonant, or other great titles",
+      "title": "WIN A FREE GAME",
+      "description": "It's the season of giving and we're giving away games! Enter now for a chance to win a FREE copy of Final Fantasy Resonance, Control Resonant, or other great titles!",
+      "button": "https://sweepwidget.com/c/ogh-holidays-2026",
+      "image": "https://content.hpgamestream.com/homepageContent/cc51090f-b455-4d51-97b0-2ab62cd25654/resources/f7917e63-f165-4929-bad0-fdd3a5de0c71.png",
+      "expire": 1798563599
+    }
+  ]
 }
