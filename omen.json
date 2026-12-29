@@ -1,15 +1,24 @@
 {
-  "updated": 1798546090,
-  "count": 1,
+  "updated": 1798575525,
+  "count": 2,
   "items": [
     {
-      "codename": "sweepstakes-holidays2026-20261214",
-      "game": "Final Fantasy Resonance, Control Resonant, or other great titles",
+      "codename": "sweepstakes-tiny-harbor-20261214",
+      "game": "Tiny Harbor",
       "title": "WIN A FREE GAME",
-      "description": "It's the season of giving and we're giving away games! Enter now for a chance to win a FREE copy of Final Fantasy Resonance, Control Resonant, or other great titles!",
+      "description": "Build and automate your own fishing harbor in this cozy idle management game! Enter now for a chance to win a FREE copy of Tiny Harbor!",
+      "button": "https://sweepwidget.com/c/ogh-tiny-harbor",
+      "image": "https://content.hpgamestream.com/homepageContent/e6c606a2-a8fc-4724-8551-87998b4b2a57/resources/a17f7195-ec99-4b20-9200-4f20214d2726.png",
+      "expire": 1799773199
+    },
+    {
+      "codename": "sweepstakes-holidays2026-green-20261217",
+      "game": "Final Fantasy Resonance, Control Resonant, or other great titles",
+      "title": "WIN A FREE GAME - LAST CHANCE!",
+      "description": "Time's almost up! Enter now for a chance to win a FREE copy of Final Fantasy Resonance, Control Resonant, or other great titles!",
       "button": "https://sweepwidget.com/c/ogh-holidays-2026",
-      "image": "https://content.hpgamestream.com/homepageContent/cc51090f-b455-4d51-97b0-2ab62cd25654/resources/f7917e63-f165-4929-bad0-fdd3a5de0c71.png",
-      "expire": 1798563599
+      "image": "https://content.hpgamestream.com/homepageContent/522a3e59-2395-47ff-a878-99c14bb69567/resources/a4af8211-db81-47b7-9c4a-e75da19e45ff.png",
+      "expire": 1799168399
     }
   ]
 }
